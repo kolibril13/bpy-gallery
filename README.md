@@ -13,11 +13,9 @@ Bringing the blender rendering engine into jupyter notebook.
 No need to install Blender.  
 Only compatible with **Python 3.13**!
 
-## Installation
-```
-uv venv --python 3.13   
-uv pip install bpy ipykernel
-```
+## Installation Video for the Jupyter Blender extension
+
+[![Watch the demo](https://img.youtube.com/vi/vhxb0HJeQs4/maxresdefault.jpg)](https://www.youtube.com/watch?v=vhxb0HJeQs4)
 
 ## Documentation
 The docs are a [Quarto](https://quarto.org) website in `docs/`. Notebooks are shown with their saved outputs (they are not executed).
