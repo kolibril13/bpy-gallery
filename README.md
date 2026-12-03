@@ -17,6 +17,10 @@ Only compatible with **Python 3.13**!
 
 [![Watch the demo](https://img.youtube.com/vi/vhxb0HJeQs4/maxresdefault.jpg)](https://www.youtube.com/watch?v=vhxb0HJeQs4)
 
+... and it works as well for marimo notebooks:
+
+[![Watch the demo](https://img.youtube.com/vi/faDD2P8prEg/maxresdefault.jpg)](https://www.youtube.com/watch?v=faDD2P8prEg)
+
 ## Documentation
 The docs are a [Quarto](https://quarto.org) website in `docs/`. Notebooks are shown with their saved outputs (they are not executed).
 ```
