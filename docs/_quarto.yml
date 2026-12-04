@@ -8,6 +8,9 @@ project:
     - basics/*.ipynb
     - databpy/*.ipynb
     - typst/*.ipynb
+  # Images referenced by the pages (the rest of assets/ is only loaded at runtime)
+  resources:
+    - assets/typst-thumbnail.jpg
 
 # Notebooks run inside Blender, so the site shows their saved outputs instead of executing them
 execute:
