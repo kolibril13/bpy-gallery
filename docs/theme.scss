@@ -85,3 +85,58 @@ a.video-card:focus-visible .video-play {
     font-size: 1.02rem;
   }
 }
+
+// Stars badge: a plain inline image, not a captioned figure
+.badge-row {
+  margin: 1.25rem 0;
+
+  img {
+    height: 28px;
+    vertical-align: middle;
+  }
+}
+
+// "What's inside" cards
+.part-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.part-card {
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-left: 4px solid $primary;
+  border-radius: 0.6rem;
+  background: rgba(128, 128, 128, 0.04);
+  padding: 1.1rem 1.25rem;
+
+  > p:first-child {
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+
+  ul {
+    margin-bottom: 0;
+    padding-left: 1.1rem;
+  }
+}
+
+.part-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: $primary;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  vertical-align: text-bottom;
+}
