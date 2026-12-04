@@ -1,3 +1,87 @@
 /*-- scss:defaults --*/
 // Deep orange, as in the previous mkdocs-material theme
 $primary: #ff5722;
+
+/*-- scss:rules --*/
+// Video tutorial cards (clickable YouTube thumbnails)
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+a.video-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 0.6rem;
+  overflow: hidden;
+  background: rgba(128, 128, 128, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-2px);
+    border-color: $primary;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.video-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #000;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  border: 2px solid #fff;
+  transition: background 0.15s ease, transform 0.15s ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 54%;
+    transform: translate(-50%, -50%);
+    border-style: solid;
+    border-width: 0.7rem 0 0.7rem 1.15rem;
+    border-color: transparent transparent transparent #fff;
+  }
+}
+
+a.video-card:hover .video-play,
+a.video-card:focus-visible .video-play {
+  background: $primary;
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video-caption {
+  display: block;
+  padding: 0.85rem 1rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+
+  strong {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 1.02rem;
+  }
+}
